@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "ok",
-  "generatedAt": "2026-11-30T21:28:39.206Z",
+  "generatedAt": "2026-12-02T05:51:05.249Z",
   "congresses": [
     118,
     119
@@ -10,7 +10,7 @@
   "rollcallsScanned": 3551,
   "members": 638,
   "voteview": {
-    "downloadedAt": "2026-11-30T21:28:39.206Z",
+    "downloadedAt": "2026-12-02T05:51:05.249Z",
     "urls": [
       "https://voteview.com/static/data/out/votes/HS118_votes.csv",
       "https://voteview.com/static/data/out/votes/HS119_votes.csv"
@@ -18,7 +18,7 @@
   },
   "congressGov": {
     "status": "ok",
-    "lastRun": "2026-11-30T21:28:39.206Z",
+    "lastRun": "2026-12-02T05:51:05.249Z",
     "billsTotal": 835,
     "billsWithPolicyArea": 835,
     "voteviewFallbackPolicyAreas": 215,
