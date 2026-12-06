@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
   "status": "ok",
-  "generatedAt": "2026-12-05T17:17:15.673Z",
+  "generatedAt": "2026-12-06T17:13:42.528Z",
   "session": 2025,
   "openLegislation": {
     "status": "ok",
-    "lastUpdated": "2026-12-05T17:16:36.598Z",
+    "lastUpdated": "2026-12-06T17:13:07.181Z",
     "bills": 25549,
-    "apiCalls": 94,
+    "apiCalls": 2,
     "pending": 0
   },
   "openStates": {
     "status": "ok",
-    "lastUpdated": "2026-12-05T17:17:15.014Z",
-    "exportUpdatedAt": "2026-12-04T23:14:42.578550+00:00",
-    "exportUrl": "https://data.openstates.org/csv/latest/NY_2025-2026_csv_5DNAUP7iRmCHr0QgKJfhct.zip",
+    "lastUpdated": "2026-12-06T17:13:41.689Z",
+    "exportUpdatedAt": "2026-12-05T23:15:24.916721+00:00",
+    "exportUrl": "https://data.openstates.org/csv/latest/NY_2025-2026_csv_2HnRaJqRn3ftKLg6eOQsVw.zip",
     "voteEvents": 2005
   },
   "note": "Run scripts/build-nysenate.mjs (the nightly GitHub Action does this) to build the New York indexes.",
   "nyMoney": {
     "status": "ok",
-    "lastUpdated": "2026-12-05T17:19:56.812Z",
+    "lastUpdated": "2026-12-06T17:16:08.990Z",
     "matched": 172,
     "unmatched": 108
   }
