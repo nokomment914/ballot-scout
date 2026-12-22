@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "status": "ok",
-  "generatedAt": "2026-12-21T17:57:41.207Z",
+  "generatedAt": "2026-12-22T15:55:44.896Z",
   "congresses": [
     118,
     119
   ],
-  "rollcallCount": 1781,
-  "rollcallsScanned": 3665,
+  "rollcallCount": 1784,
+  "rollcallsScanned": 3668,
   "members": 639,
   "voteview": {
-    "downloadedAt": "2026-12-21T17:57:41.207Z",
+    "downloadedAt": "2026-12-22T15:55:44.896Z",
     "urls": [
       "https://voteview.com/static/data/out/votes/HS118_votes.csv",
       "https://voteview.com/static/data/out/votes/HS119_votes.csv"
@@ -18,12 +18,12 @@
   },
   "congressGov": {
     "status": "partial",
-    "lastRun": "2026-12-21T17:57:41.207Z",
-    "billsTotal": 868,
-    "billsWithPolicyArea": 865,
+    "lastRun": "2026-12-22T15:55:44.896Z",
+    "billsTotal": 870,
+    "billsWithPolicyArea": 868,
     "voteviewFallbackPolicyAreas": 229,
     "calls": 5,
     "errors": 0,
-    "remaining": 3
+    "remaining": 2
   }
 }
